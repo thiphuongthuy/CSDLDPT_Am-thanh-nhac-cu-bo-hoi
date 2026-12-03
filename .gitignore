@@ -1,18 +1,8 @@
-# Large data files
-*.rar
-*.zip
-
-# Python
+﻿.venv/
+.idea/
 __pycache__/
-*.py[cod]
-*.egg-info/
-.env
-venv/
-env/
-
-# Jupyter Notebook checkpoints
+*.pyc
 .ipynb_checkpoints/
-
-# OS
-.DS_Store
-Thumbs.db
+zip code/
+*.zip
+*.rar

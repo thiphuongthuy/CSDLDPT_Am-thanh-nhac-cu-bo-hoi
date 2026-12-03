@@ -1,0 +1,624 @@
+audio_id,file_path,instrument,family,top1_instrument,top1_family,p1,p1_family,p5,ap,top1_score
+1,Bagpipes\A#4_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,97.21
+2,Bagpipes\A#4_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,98.2
+3,Bagpipes\A4_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,97.63
+4,Bagpipes\A4_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,98.2
+5,Bagpipes\B4_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,96.01
+6,Bagpipes\B4_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,96.48
+7,Bagpipes\C#5_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,98.06
+8,Bagpipes\C#5_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,98.06
+9,Bagpipes\C5_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,96.61
+10,Bagpipes\C5_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,96.61
+11,Bagpipes\D#5_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,92.44
+12,Bagpipes\D#5_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,0.8,0.95,90.91
+13,Bagpipes\D5_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,99.02
+14,Bagpipes\D5_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,99.02
+15,Bagpipes\drone_G2_1.wav,Bagpipes,Lưỡi gà + túi hơi,Clarinet,Lưỡi gà đơn (Single reed),0,0,0.2,0.5,90.88
+16,Bagpipes\drone_G3_3.wav,Bagpipes,Lưỡi gà + túi hơi,Clarinet,Lưỡi gà đơn (Single reed),0,0,0.4,0.41666666666666663,84.05
+17,Bagpipes\E5_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,0.8,1.0,97.61
+18,Bagpipes\E5_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,97.61
+19,Bagpipes\F#5_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,0.8,1.0,98.99
+20,Bagpipes\F#5_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,0.8,1.0,98.99
+21,Bagpipes\F4_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,97.26
+22,Bagpipes\F5_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,96.46
+23,Bagpipes\F5_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,96.46
+24,Bagpipes\G4_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,97.26
+25,Bagpipes\G4_32.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,1.0,1.0,97.39
+26,Bagpipes\G5_31.wav,Bagpipes,Lưỡi gà + túi hơi,Bagpipes,Lưỡi gà + túi hơi,1,1,0.4,1.0,94.37
+27,Bassoon\Bassoon_001.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,83.53
+28,Bassoon\Bassoon_002.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,0.9166666666666666,79.42
+29,Bassoon\Bassoon_003.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,0.7555555555555555,80.15
+30,Bassoon\Bassoon_004.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,83.29
+31,Bassoon\Bassoon_005.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,83.25
+32,Bassoon\Bassoon_006.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.4,1.0,97.72
+33,Bassoon\Bassoon_007.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.8875,76.95
+34,Bassoon\Bassoon_008.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,84.43
+35,Bassoon\Bassoon_009.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,90.08
+36,Bassoon\Bassoon_010.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,80.25
+37,Bassoon\Bassoon_011.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,0.7555555555555555,92.06
+38,Bassoon\Bassoon_012.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.2,1.0,87.19
+39,Bassoon\Bassoon_013.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.4,1.0,93.22
+40,Bassoon\Bassoon_014.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,84.46
+41,Bassoon\Bassoon_015.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,0.7555555555555555,87.19
+42,Bassoon\Bassoon_016.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.4,1.0,97.72
+43,Bassoon\Bassoon_017.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,76.99
+44,Bassoon\Bassoon_018.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,91.78
+45,Bassoon\Bassoon_019.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,85.3
+46,Bassoon\Bassoon_020.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,93.47
+47,Bassoon\Bassoon_021.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.8875,86.46
+48,Bassoon\Bassoon_022.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,80.25
+49,Bassoon\Bassoon_023.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,91.5
+50,Bassoon\Bassoon_024.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,0.9166666666666666,85.3
+51,Bassoon\Bassoon_025.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,81.34
+52,Bassoon\Bassoon_026.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,91.78
+53,Bassoon\Bassoon_027.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,84.58
+54,Bassoon\Bassoon_028.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,93.07
+55,Bassoon\Bassoon_029.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,87.84
+56,Bassoon\Bassoon_030.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,90.46
+57,Bassoon\Bassoon_031.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,86.38
+58,Bassoon\Bassoon_032.wav,Bassoon,Lưỡi gà đôi (Double reed),Saxophone,Lưỡi gà đơn (Single reed),0,0,0.0,0.0,72.99
+59,Bassoon\Bassoon_033.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.8041666666666667,76.19
+60,Bassoon\Bassoon_034.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,86.63
+61,Bassoon\Bassoon_035.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,82.31
+62,Bassoon\Bassoon_036.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,83.09
+63,Bassoon\Bassoon_037.wav,Bassoon,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),0,1,0.0,0.0,89.54
+64,Bassoon\Bassoon_038.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,0.9166666666666666,88.64
+65,Bassoon\Bassoon_039.wav,Bassoon,Lưỡi gà đôi (Double reed),Ocarina,Sáo hình bình (Vessel flute),0,0,0.6,0.5888888888888889,84.55
+66,Bassoon\Bassoon_040.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,79.37
+67,Bassoon\Bassoon_041.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,83.62
+68,Bassoon\Bassoon_042.wav,Bassoon,Lưỡi gà đôi (Double reed),Ocarina,Sáo hình bình (Vessel flute),0,0,0.0,0.0,88.54
+69,Bassoon\Bassoon_043.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.8041666666666667,85.59
+70,Bassoon\Bassoon_044.wav,Bassoon,Lưỡi gà đôi (Double reed),French Horn,Đồng (Brass),0,0,0.2,0.5,82.72
+71,Bassoon\Bassoon_045.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,84.46
+72,Bassoon\Bassoon_046.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,87.54
+73,Bassoon\Bassoon_047.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,87.91
+74,Bassoon\Bassoon_048.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,87.54
+75,Bassoon\Bassoon_049.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,90.46
+76,Bassoon\Bassoon_050.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,82.17
+77,Bassoon\Bassoon_051.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,87.14
+78,Bassoon\Bassoon_052.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.8,0.8875,92.06
+79,Bassoon\Bassoon_053.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,83.62
+80,Bassoon\Bassoon_054.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,82.59
+81,Bassoon\Bassoon_055.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,91.5
+82,Bassoon\Bassoon_056.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,93.47
+83,Bassoon\Bassoon_057.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,84.82
+84,Bassoon\Bassoon_058.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,0.6,0.9166666666666666,93.07
+85,Bassoon\Bassoon_059.wav,Bassoon,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,82.32
+86,Bassoon\Bassoon_060.wav,Bassoon,Lưỡi gà đôi (Double reed),Trombone,Đồng (Brass),0,0,0.0,0.0,82.21
+87,Clarinet\Clarinet_001.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,82.82
+88,Clarinet\Clarinet_002.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,0.8666666666666667,88.84
+89,Clarinet\Clarinet_003.wav,Clarinet,Lưỡi gà đơn (Single reed),Piccolo,Sáo (Woodwind - Flute),0,0,0.0,0.0,77.15
+90,Clarinet\Clarinet_004.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,0.7555555555555555,79.41
+91,Clarinet\Clarinet_005.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.2,1.0,86.0
+92,Clarinet\Clarinet_006.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,72.84
+93,Clarinet\Clarinet_007.wav,Clarinet,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),0,1,0.2,0.25,79.95
+94,Clarinet\Clarinet_008.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,0.8055555555555555,85.64
+95,Clarinet\Clarinet_009.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,0.75,87.44
+96,Clarinet\Clarinet_010.wav,Clarinet,Lưỡi gà đơn (Single reed),Recorder,Sáo (Woodwind - Flute),0,0,0.0,0.0,87.94
+97,Clarinet\Clarinet_011.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,82.82
+98,Clarinet\Clarinet_012.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,85.1
+99,Clarinet\Clarinet_013.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,82.86
+100,Clarinet\Clarinet_014.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,90.9
+101,Clarinet\Clarinet_015.wav,Clarinet,Lưỡi gà đơn (Single reed),Recorder,Sáo (Woodwind - Flute),0,0,0.0,0.0,88.13
+102,Clarinet\Clarinet_016.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,85.64
+103,Clarinet\Clarinet_017.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,88.65
+104,Clarinet\Clarinet_018.wav,Clarinet,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),0,1,0.6,0.5888888888888889,82.89
+105,Clarinet\Clarinet_019.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,82.07
+106,Clarinet\Clarinet_020.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,0.8041666666666667,82.07
+107,Clarinet\Clarinet_021.wav,Clarinet,Lưỡi gà đơn (Single reed),Bagpipes,Lưỡi gà + túi hơi,0,0,0.4,0.5833333333333333,90.88
+108,Clarinet\Clarinet_022.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,85.1
+109,Clarinet\Clarinet_023.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,81.06
+110,Clarinet\Clarinet_024.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,1.0,87.76
+111,Clarinet\Clarinet_025.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,87.33
+112,Clarinet\Clarinet_026.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,0.8333333333333333,88.97
+113,Clarinet\Clarinet_027.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,0.8333333333333333,89.74
+114,Clarinet\Clarinet_028.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,0.8333333333333333,89.74
+115,Clarinet\Clarinet_029.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,0.9166666666666666,86.73
+116,Clarinet\Clarinet_030.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,0.75,88.99
+117,Clarinet\Clarinet_031.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,86.73
+118,Clarinet\Clarinet_032.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,1.0,91.67
+119,Clarinet\Clarinet_033.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,1.0,89.87
+120,Clarinet\Clarinet_034.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.2,1.0,79.68
+121,Clarinet\Clarinet_035.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,83.15
+122,Clarinet\Clarinet_036.wav,Clarinet,Lưỡi gà đơn (Single reed),Bagpipes,Lưỡi gà + túi hơi,0,0,0.4,0.45,84.05
+123,Clarinet\Clarinet_037.wav,Clarinet,Lưỡi gà đơn (Single reed),Oboe,Lưỡi gà đôi (Double reed),0,0,0.4,0.325,89.72
+124,Clarinet\Clarinet_038.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,0.8666666666666667,88.06
+125,Clarinet\Clarinet_039.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,0.8041666666666667,83.54
+126,Clarinet\Clarinet_040.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,0.8333333333333333,95.46
+127,Clarinet\Clarinet_041.wav,Clarinet,Lưỡi gà đơn (Single reed),Flute,Sáo (Woodwind - Flute),0,0,0.0,0.0,82.62
+128,Clarinet\Clarinet_042.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,1.0,91.67
+129,Clarinet\Clarinet_043.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,0.8333333333333333,95.46
+130,Clarinet\Clarinet_044.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,1.0,90.28
+131,Clarinet\Clarinet_045.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,1.0,86.0
+132,Clarinet\Clarinet_046.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,0.9166666666666666,87.76
+133,Clarinet\Clarinet_047.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,88.84
+134,Clarinet\Clarinet_048.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,83.65
+135,Clarinet\Clarinet_049.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,1.0,77.76
+136,Clarinet\Clarinet_050.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,0.9166666666666666,90.9
+137,Clarinet\Clarinet_051.wav,Clarinet,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),0,1,0.4,0.45,89.66
+138,Clarinet\Clarinet_052.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,0.9166666666666666,79.41
+139,Clarinet\Clarinet_053.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.6,0.7555555555555555,89.87
+140,Clarinet\Clarinet_054.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,82.37
+141,Clarinet\Clarinet_055.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,0.8333333333333333,90.28
+142,Clarinet\Clarinet_056.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,0.8041666666666667,88.65
+143,Clarinet\Clarinet_057.wav,Clarinet,Lưỡi gà đơn (Single reed),Flute,Sáo (Woodwind - Flute),0,0,0.0,0.0,77.15
+144,Clarinet\Clarinet_058.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.8,1.0,83.82
+145,Clarinet\Clarinet_059.wav,Clarinet,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),1,1,0.4,0.7,82.81
+146,Clarinet\Clarinet_060.wav,Clarinet,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),0,1,0.0,0.0,72.26
+147,Flute\Flute_001.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.2,1.0,96.01
+148,Flute\Flute_002.wav,Flute,Sáo (Woodwind - Flute),Bassoon,Lưỡi gà đôi (Double reed),0,0,0.2,0.25,86.26
+149,Flute\Flute_003.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.4,1.0,86.74
+150,Flute\Flute_004.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.0,0.0,81.71
+151,Flute\Flute_005.wav,Flute,Sáo (Woodwind - Flute),French Horn,Đồng (Brass),0,0,0.2,0.5,85.02
+152,Flute\Flute_006.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,1.0,1.0,89.71
+153,Flute\Flute_007.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.4,0.5833333333333333,86.03
+154,Flute\Flute_008.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,1.0,1.0,75.78
+155,Flute\Flute_009.wav,Flute,Sáo (Woodwind - Flute),French Horn,Đồng (Brass),0,0,0.0,0.0,82.36
+156,Flute\Flute_010.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.2,0.25,83.07
+157,Flute\Flute_011.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.6,1.0,96.01
+158,Flute\Flute_012.wav,Flute,Sáo (Woodwind - Flute),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.6,0.6388888888888888,77.15
+159,Flute\Flute_013.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,1.0,1.0,77.51
+160,Flute\Flute_014.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.2,1.0,83.8
+161,Flute\Flute_015.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.4,1.0,85.13
+162,Flute\Flute_016.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,0.95,83.8
+163,Flute\Flute_017.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,0.95,80.32
+164,Flute\Flute_018.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.6,1.0,82.44
+165,Flute\Flute_019.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.8,0.6791666666666667,80.36
+166,Flute\Flute_020.wav,Flute,Sáo (Woodwind - Flute),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.2,0.3333333333333333,81.73
+167,Flute\Flute_021.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.4,0.7,87.88
+168,Flute\Flute_022.wav,Flute,Sáo (Woodwind - Flute),Bassoon,Lưỡi gà đôi (Double reed),0,0,0.4,0.45,76.72
+169,Flute\Flute_023.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.2,1.0,85.13
+170,Flute\Flute_024.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.6,0.7000000000000001,83.99
+171,Flute\Flute_025.wav,Flute,Sáo (Woodwind - Flute),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.4,0.325,82.84
+172,Flute\Flute_026.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,0.95,93.5
+173,Flute\Flute_027.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,0.8875,82.72
+174,Flute\Flute_028.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.2,1.0,71.9
+175,Flute\Flute_029.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,0.8875,77.69
+176,Flute\Flute_030.wav,Flute,Sáo (Woodwind - Flute),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.0,0.0,86.53
+177,Flute\Flute_031.wav,Flute,Sáo (Woodwind - Flute),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.4,0.5,70.05
+178,Flute\Flute_032.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.6,0.7555555555555555,81.91
+179,Flute\Flute_033.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,1.0,83.12
+180,Flute\Flute_034.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,1.0,1.0,90.63
+181,Flute\Flute_035.wav,Flute,Sáo (Woodwind - Flute),Bassoon,Lưỡi gà đôi (Double reed),0,0,0.4,0.5,72.8
+182,Flute\Flute_036.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.2,1.0,87.88
+183,Flute\Flute_037.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.2,0.25,85.45
+184,Flute\Flute_038.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.2,1.0,77.56
+185,Flute\Flute_039.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,1.0,1.0,87.66
+186,Flute\Flute_040.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.2,0.3333333333333333,92.3
+187,Flute\Flute_041.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,0.8875,84.32
+188,Flute\Flute_042.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,1.0,77.56
+189,Flute\Flute_043.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,1.0,1.0,90.63
+190,Flute\Flute_044.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,1.0,1.0,86.13
+191,Flute\Flute_045.wav,Flute,Sáo (Woodwind - Flute),French Horn,Đồng (Brass),0,0,0.2,0.25,79.94
+192,Flute\Flute_046.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,1.0,87.24
+193,Flute\Flute_047.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,1.0,1.0,87.91
+194,Flute\Flute_048.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.6,1.0,75.78
+195,Flute\Flute_049.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.6,0.8666666666666667,88.5
+196,Flute\Flute_050.wav,Flute,Sáo (Woodwind - Flute),Trumpet,Đồng (Brass),0,0,0.4,0.325,84.43
+197,Flute\Flute_051.wav,Flute,Sáo (Woodwind - Flute),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.0,0.0,84.93
+198,Flute\Flute_052.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,0.8041666666666667,93.5
+199,Flute\Flute_053.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.4,0.8333333333333333,88.5
+200,Flute\Flute_054.wav,Flute,Sáo (Woodwind - Flute),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.2,0.3333333333333333,82.62
+201,Flute\Flute_055.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.0,0.0,91.39
+202,Flute\Flute_056.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.2,0.5,78.03
+203,Flute\Flute_057.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,0.8,1.0,84.77
+204,Flute\Flute_058.wav,Flute,Sáo (Woodwind - Flute),Flute,Sáo (Woodwind - Flute),1,1,1.0,1.0,87.22
+205,Flute\Flute_059.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.4,0.45,77.21
+206,Flute\Flute_060.wav,Flute,Sáo (Woodwind - Flute),Oboe,Lưỡi gà đôi (Double reed),0,0,0.4,0.5833333333333333,79.68
+207,French Horn\French_Horn_001.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.6,1.0,89.26
+208,French Horn\French_Horn_002.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,83.62
+209,French Horn\French_Horn_003.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,96.25
+210,French Horn\French_Horn_004.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,92.91
+211,French Horn\French_Horn_005.wav,French Horn,Đồng (Brass),Tuba,Đồng (Brass),0,1,0.2,0.5,88.9
+212,French Horn\French_Horn_006.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,1.0,87.68
+213,French Horn\French_Horn_007.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.4,0.75,89.48
+214,French Horn\French_Horn_008.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,91.17
+215,French Horn\French_Horn_009.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,0.95,92.02
+216,French Horn\French_Horn_010.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,89.11
+217,French Horn\French_Horn_011.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.4,1.0,94.33
+218,French Horn\French_Horn_012.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,94.02
+219,French Horn\French_Horn_013.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.6,0.7555555555555555,87.68
+220,French Horn\French_Horn_014.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.6,1.0,94.23
+221,French Horn\French_Horn_015.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,87.73
+222,French Horn\French_Horn_016.wav,French Horn,Đồng (Brass),Tuba,Đồng (Brass),0,1,0.2,0.2,89.31
+223,French Horn\French_Horn_017.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,91.45
+224,French Horn\French_Horn_018.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,91.17
+225,French Horn\French_Horn_019.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,1.0,87.85
+226,French Horn\French_Horn_020.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.4,1.0,93.27
+227,French Horn\French_Horn_021.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,91.08
+228,French Horn\French_Horn_022.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,90.86
+229,French Horn\French_Horn_023.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,1.0,88.84
+230,French Horn\French_Horn_024.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.4,0.8333333333333333,94.33
+231,French Horn\French_Horn_025.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,96.5
+232,French Horn\French_Horn_026.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,89.06
+233,French Horn\French_Horn_027.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.2,1.0,89.48
+234,French Horn\French_Horn_028.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,93.68
+235,French Horn\French_Horn_029.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,1.0,87.87
+236,French Horn\French_Horn_030.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,89.52
+237,French Horn\French_Horn_031.wav,French Horn,Đồng (Brass),Tuba,Đồng (Brass),0,1,0.4,0.41666666666666663,90.38
+238,French Horn\French_Horn_032.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,1.0,96.5
+239,French Horn\French_Horn_033.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,89.52
+240,French Horn\French_Horn_034.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,95.73
+241,French Horn\French_Horn_035.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,94.54
+242,French Horn\French_Horn_036.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,91.97
+243,French Horn\French_Horn_037.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,0.8041666666666667,94.23
+244,French Horn\French_Horn_038.wav,French Horn,Đồng (Brass),Bagpipes,Lưỡi gà + túi hơi,0,0,0.0,0.0,82.68
+245,French Horn\French_Horn_039.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,0.95,88.84
+246,French Horn\French_Horn_040.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,82.89
+247,French Horn\French_Horn_041.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,91.97
+248,French Horn\French_Horn_042.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,91.08
+249,French Horn\French_Horn_043.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,89.11
+250,French Horn\French_Horn_044.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,83.3
+251,French Horn\French_Horn_045.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,93.42
+252,French Horn\French_Horn_046.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,0.8041666666666667,91.77
+253,French Horn\French_Horn_047.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,95.73
+254,French Horn\French_Horn_048.wav,French Horn,Đồng (Brass),Saxophone,Lưỡi gà đơn (Single reed),0,0,0.8,0.6791666666666667,78.44
+255,French Horn\French_Horn_049.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,89.62
+256,French Horn\French_Horn_050.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,91.45
+257,French Horn\French_Horn_051.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.4,1.0,93.27
+258,French Horn\French_Horn_052.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,91.26
+259,French Horn\French_Horn_053.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,89.19
+260,French Horn\French_Horn_054.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,1.0,84.41
+261,French Horn\French_Horn_055.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,90.59
+262,French Horn\French_Horn_056.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.8,0.8875,81.79
+263,French Horn\French_Horn_057.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,88.28
+264,French Horn\French_Horn_058.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,0.4,0.8333333333333333,92.44
+265,French Horn\French_Horn_059.wav,French Horn,Đồng (Brass),French Horn,Đồng (Brass),1,1,1.0,1.0,90.11
+266,French Horn\French_Horn_060.wav,French Horn,Đồng (Brass),Tuba,Đồng (Brass),0,1,0.0,0.0,89.95
+267,Oboe\Oboe_001.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,88.93
+268,Oboe\Oboe_002.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,84.99
+269,Oboe\Oboe_003.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,92.95
+270,Oboe\Oboe_004.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.4,1.0,91.19
+271,Oboe\Oboe_005.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,79.44
+272,Oboe\Oboe_006.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.6,0.9166666666666666,87.4
+273,Oboe\Oboe_007.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,91.74
+274,Oboe\Oboe_008.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,90.43
+275,Oboe\Oboe_009.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,84.59
+276,Oboe\Oboe_010.wav,Oboe,Lưỡi gà đôi (Double reed),Flute,Sáo (Woodwind - Flute),0,0,0.8,0.6791666666666667,79.68
+277,Oboe\Oboe_011.wav,Oboe,Lưỡi gà đôi (Double reed),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.4,0.5833333333333333,86.22
+278,Oboe\Oboe_012.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,82.9
+279,Oboe\Oboe_013.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,86.81
+280,Oboe\Oboe_014.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,0.8875,89.94
+281,Oboe\Oboe_015.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.4,0.8333333333333333,88.45
+282,Oboe\Oboe_016.wav,Oboe,Lưỡi gà đôi (Double reed),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.2,0.3333333333333333,85.56
+283,Oboe\Oboe_017.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.2,1.0,86.25
+284,Oboe\Oboe_018.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,78.13
+285,Oboe\Oboe_019.wav,Oboe,Lưỡi gà đôi (Double reed),Flute,Sáo (Woodwind - Flute),0,0,0.8,0.6791666666666667,84.53
+286,Oboe\Oboe_020.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,75.98
+287,Oboe\Oboe_021.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,79.44
+288,Oboe\Oboe_022.wav,Oboe,Lưỡi gà đôi (Double reed),Bassoon,Lưỡi gà đôi (Double reed),0,1,0.4,0.45,89.54
+289,Oboe\Oboe_023.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,88.24
+290,Oboe\Oboe_024.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,87.4
+291,Oboe\Oboe_025.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,87.86
+292,Oboe\Oboe_026.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.6,0.8055555555555555,87.86
+293,Oboe\Oboe_027.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,82.9
+294,Oboe\Oboe_028.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,84.58
+295,Oboe\Oboe_029.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,86.81
+296,Oboe\Oboe_030.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,88.15
+297,Oboe\Oboe_031.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,88.93
+298,Oboe\Oboe_032.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,81.77
+299,Oboe\Oboe_033.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.4,0.7,86.25
+300,Oboe\Oboe_034.wav,Oboe,Lưỡi gà đôi (Double reed),Saxophone,Lưỡi gà đơn (Single reed),0,0,0.6,0.4777777777777777,86.7
+301,Oboe\Oboe_035.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,72.83
+302,Oboe\Oboe_036.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,0.8875,83.12
+303,Oboe\Oboe_037.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,81.77
+304,Oboe\Oboe_038.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,91.39
+305,Oboe\Oboe_039.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,89.94
+306,Oboe\Oboe_040.wav,Oboe,Lưỡi gà đôi (Double reed),Flute,Sáo (Woodwind - Flute),0,0,0.4,0.41666666666666663,83.17
+307,Oboe\Oboe_041.wav,Oboe,Lưỡi gà đôi (Double reed),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.4,0.45,86.5
+308,Oboe\Oboe_042.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,91.51
+309,Oboe\Oboe_043.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,91.74
+310,Oboe\Oboe_044.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,88.24
+311,Oboe\Oboe_045.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,0.8041666666666667,96.64
+312,Oboe\Oboe_046.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.4,0.8333333333333333,92.85
+313,Oboe\Oboe_047.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.4,1.0,91.19
+314,Oboe\Oboe_048.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,85.39
+315,Oboe\Oboe_049.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.6,1.0,88.45
+316,Oboe\Oboe_050.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,82.51
+317,Oboe\Oboe_051.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,91.39
+318,Oboe\Oboe_052.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,82.12
+319,Oboe\Oboe_053.wav,Oboe,Lưỡi gà đôi (Double reed),Flute,Sáo (Woodwind - Flute),0,0,0.2,0.25,92.3
+320,Oboe\Oboe_054.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.6,0.7000000000000001,79.48
+321,Oboe\Oboe_055.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,1.0,1.0,91.51
+322,Oboe\Oboe_056.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,92.95
+323,Oboe\Oboe_057.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,1.0,77.26
+324,Oboe\Oboe_058.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.6,0.9166666666666666,88.94
+325,Oboe\Oboe_059.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.4,1.0,96.64
+326,Oboe\Oboe_060.wav,Oboe,Lưỡi gà đôi (Double reed),Oboe,Lưỡi gà đôi (Double reed),1,1,0.8,0.95,87.92
+327,Ocarina\A#5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,1.0,1.0,98.74
+328,Ocarina\A5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,1.0,1.0,98.74
+329,Ocarina\A6.wav,Ocarina,Sáo hình bình (Vessel flute),Recorder,Sáo (Woodwind - Flute),0,0,0.0,0.0,95.51
+330,Ocarina\B5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,0.8,1.0,98.09
+331,Ocarina\C#5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,0.6,1.0,98.86
+332,Ocarina\D5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,0.6,1.0,98.86
+333,Ocarina\E5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,1.0,1.0,97.28
+334,Ocarina\E6.wav,Ocarina,Sáo hình bình (Vessel flute),Recorder,Sáo (Woodwind - Flute),0,0,0.0,0.0,90.52
+335,Ocarina\F#4.wav,Ocarina,Sáo hình bình (Vessel flute),French Horn,Đồng (Brass),0,0,0.0,0.0,88.83
+336,Ocarina\F#5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,1.0,1.0,97.56
+337,Ocarina\F5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,1.0,1.0,97.28
+338,Ocarina\G#5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,1.0,1.0,98.88
+339,Ocarina\G5_01.wav,Ocarina,Sáo hình bình (Vessel flute),Ocarina,Sáo hình bình (Vessel flute),1,1,1.0,1.0,98.88
+340,Piccolo\piccolo_A#4_staccato1.wav,Piccolo,Sáo (Woodwind - Flute),Piccolo,Sáo (Woodwind - Flute),1,1,0.4,0.7,82.95
+341,Piccolo\piccolo_A#5_staccato1.wav,Piccolo,Sáo (Woodwind - Flute),Piccolo,Sáo (Woodwind - Flute),1,1,0.4,0.75,82.95
+342,Piccolo\piccolo_A#6_staccato1.wav,Piccolo,Sáo (Woodwind - Flute),Piccolo,Sáo (Woodwind - Flute),1,1,0.2,1.0,74.04
+343,Piccolo\piccolo_C5_sustain1.wav,Piccolo,Sáo (Woodwind - Flute),Piccolo,Sáo (Woodwind - Flute),1,1,0.4,1.0,93.96
+344,Piccolo\piccolo_C6_sustain1.wav,Piccolo,Sáo (Woodwind - Flute),Piccolo,Sáo (Woodwind - Flute),1,1,0.4,1.0,95.01
+345,Piccolo\piccolo_G4_sustain1.wav,Piccolo,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),0,1,0.2,0.5,92.45
+346,Piccolo\piccolo_G5_staccato1.wav,Piccolo,Sáo (Woodwind - Flute),Saxophone,Lưỡi gà đơn (Single reed),0,0,0.0,0.0,69.03
+347,Piccolo\piccolo_G5_sustain1.wav,Piccolo,Sáo (Woodwind - Flute),Piccolo,Sáo (Woodwind - Flute),1,1,0.2,1.0,92.3
+348,Piccolo\piccolo_G6_staccato1.wav,Piccolo,Sáo (Woodwind - Flute),Piccolo,Sáo (Woodwind - Flute),1,1,0.6,1.0,76.1
+349,Piccolo\piccolo_G6_sustain1.wav,Piccolo,Sáo (Woodwind - Flute),Piccolo,Sáo (Woodwind - Flute),1,1,0.4,1.0,95.01
+350,Recorder\A#5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.31
+351,Recorder\A#5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.31
+352,Recorder\A5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,97.85
+353,Recorder\A5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,97.85
+354,Recorder\A6_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.6,0.8055555555555555,97.45
+355,Recorder\A6_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.6,0.9166666666666666,97.45
+356,Recorder\B5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.07
+357,Recorder\B5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.07
+358,Recorder\C#6_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,98.54
+359,Recorder\C#6_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,98.54
+360,Recorder\C5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.6,1.0,96.36
+361,Recorder\C5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.4,1.0,96.36
+362,Recorder\C6_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,98.55
+363,Recorder\C6_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,98.55
+364,Recorder\D5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.2,1.0,97.16
+365,Recorder\D5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.2,1.0,97.16
+366,Recorder\D6_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,98.57
+367,Recorder\D6_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.8,1.0,98.57
+368,Recorder\E5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.6,0.8666666666666667,97.03
+369,Recorder\E5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.4,1.0,97.03
+370,Recorder\E6_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.03
+371,Recorder\E6_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.03
+372,Recorder\F#5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,97.06
+373,Recorder\F#5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.8,1.0,97.06
+374,Recorder\F5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,97.66
+375,Recorder\F5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.6,1.0,97.66
+376,Recorder\F6_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.09
+377,Recorder\F6_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.09
+378,Recorder\G#5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,97.24
+379,Recorder\G#5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,0.8,1.0,97.24
+380,Recorder\G5_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,97.08
+381,Recorder\G5_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,97.08
+382,Recorder\G6_01.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.58
+383,Recorder\G6_02.wav,Recorder,Sáo (Woodwind - Flute),Recorder,Sáo (Woodwind - Flute),1,1,1.0,1.0,99.58
+384,Saxophone\Saxophone_001.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.6,0.9166666666666666,95.02
+385,Saxophone\Saxophone_002.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,79.76
+386,Saxophone\Saxophone_003.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.2,1.0,87.34
+387,Saxophone\Saxophone_004.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,80.03
+388,Saxophone\Saxophone_005.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,72.21
+389,Saxophone\Saxophone_006.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.4,1.0,93.8
+390,Saxophone\Saxophone_007.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.8875,86.18
+391,Saxophone\Saxophone_008.wav,Saxophone,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),0,1,0.4,0.3666666666666667,82.89
+392,Saxophone\Saxophone_009.wav,Saxophone,Lưỡi gà đơn (Single reed),Bagpipes,Lưỡi gà + túi hơi,0,0,0.2,0.3333333333333333,85.65
+393,Saxophone\Saxophone_010.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,84.85
+394,Saxophone\Saxophone_011.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,77.35
+395,Saxophone\Saxophone_012.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.8041666666666667,82.27
+396,Saxophone\Saxophone_013.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,83.77
+397,Saxophone\Saxophone_014.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,85.55
+398,Saxophone\Saxophone_015.wav,Saxophone,Lưỡi gà đơn (Single reed),Oboe,Lưỡi gà đôi (Double reed),0,0,0.0,0.0,86.7
+399,Saxophone\Saxophone_016.wav,Saxophone,Lưỡi gà đơn (Single reed),Trumpet,Đồng (Brass),0,0,0.4,0.45,84.44
+400,Saxophone\Saxophone_017.wav,Saxophone,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),0,1,0.0,0.0,89.66
+401,Saxophone\Saxophone_018.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,84.49
+402,Saxophone\Saxophone_019.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.6,0.8055555555555555,90.06
+403,Saxophone\Saxophone_020.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.4,0.7,90.06
+404,Saxophone\Saxophone_021.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.4,0.8333333333333333,87.34
+405,Saxophone\Saxophone_022.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.8875,93.39
+406,Saxophone\Saxophone_023.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.8041666666666667,81.31
+407,Saxophone\Saxophone_024.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.8041666666666667,83.93
+408,Saxophone\Saxophone_025.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,80.79
+409,Saxophone\Saxophone_026.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,1.0,93.39
+410,Saxophone\Saxophone_027.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,86.81
+411,Saxophone\Saxophone_028.wav,Saxophone,Lưỡi gà đơn (Single reed),Trumpet,Đồng (Brass),0,0,0.0,0.0,92.82
+412,Saxophone\Saxophone_029.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.4,1.0,92.85
+413,Saxophone\Saxophone_030.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,1.0,94.31
+414,Saxophone\Saxophone_031.wav,Saxophone,Lưỡi gà đơn (Single reed),Bagpipes,Lưỡi gà + túi hơi,0,0,0.2,0.3333333333333333,82.27
+415,Saxophone\Saxophone_032.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,81.2
+416,Saxophone\Saxophone_033.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.6,0.7555555555555555,78.3
+417,Saxophone\Saxophone_034.wav,Saxophone,Lưỡi gà đơn (Single reed),French Horn,Đồng (Brass),0,0,0.4,0.41666666666666663,78.44
+418,Saxophone\Saxophone_035.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,86.18
+419,Saxophone\Saxophone_036.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,84.49
+420,Saxophone\Saxophone_037.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.6,0.9166666666666666,76.54
+421,Saxophone\Saxophone_038.wav,Saxophone,Lưỡi gà đơn (Single reed),Tuba,Đồng (Brass),0,0,0.0,0.0,80.37
+422,Saxophone\Saxophone_039.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.4,1.0,93.8
+423,Saxophone\Saxophone_040.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,76.38
+424,Saxophone\Saxophone_041.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,86.81
+425,Saxophone\Saxophone_042.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.6,0.7000000000000001,73.02
+426,Saxophone\Saxophone_043.wav,Saxophone,Lưỡi gà đơn (Single reed),Flute,Sáo (Woodwind - Flute),0,0,0.2,0.5,86.96
+427,Saxophone\Saxophone_044.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,92.14
+428,Saxophone\Saxophone_045.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.2,1.0,85.75
+429,Saxophone\Saxophone_046.wav,Saxophone,Lưỡi gà đơn (Single reed),Flute,Sáo (Woodwind - Flute),0,0,0.0,0.0,85.13
+430,Saxophone\Saxophone_047.wav,Saxophone,Lưỡi gà đơn (Single reed),Bassoon,Lưỡi gà đôi (Double reed),0,0,0.2,0.25,79.31
+431,Saxophone\Saxophone_048.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.6,0.7555555555555555,92.14
+432,Saxophone\Saxophone_049.wav,Saxophone,Lưỡi gà đơn (Single reed),Trumpet,Đồng (Brass),0,0,0.2,0.25,77.79
+433,Saxophone\Saxophone_050.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,85.55
+434,Saxophone\Saxophone_051.wav,Saxophone,Lưỡi gà đơn (Single reed),Recorder,Sáo (Woodwind - Flute),0,0,0.0,0.0,88.62
+435,Saxophone\Saxophone_052.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,84.85
+436,Saxophone\Saxophone_053.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,1.0,95.02
+437,Saxophone\Saxophone_054.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.95,94.31
+438,Saxophone\Saxophone_055.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.6,1.0,75.31
+439,Saxophone\Saxophone_056.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,82.95
+440,Saxophone\Saxophone_057.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.4,0.75,83.74
+441,Saxophone\Saxophone_058.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,1.0,1.0,88.1
+442,Saxophone\Saxophone_059.wav,Saxophone,Lưỡi gà đơn (Single reed),Clarinet,Lưỡi gà đơn (Single reed),0,1,0.8,0.6791666666666667,80.93
+443,Saxophone\Saxophone_060.wav,Saxophone,Lưỡi gà đơn (Single reed),Saxophone,Lưỡi gà đơn (Single reed),1,1,0.8,0.8041666666666667,82.82
+444,Trombone\Trombone_001.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,1.0,83.34
+445,Trombone\Trombone_002.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,84.59
+446,Trombone\Trombone_003.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,1.0,89.52
+447,Trombone\Trombone_004.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,85.99
+448,Trombone\Trombone_005.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,1.0,88.07
+449,Trombone\Trombone_006.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,85.98
+450,Trombone\Trombone_007.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.4,1.0,85.73
+451,Trombone\Trombone_008.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,83.04
+452,Trombone\Trombone_009.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,84.23
+453,Trombone\Trombone_010.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,88.52
+454,Trombone\Trombone_011.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,0.95,88.57
+455,Trombone\Trombone_012.wav,Trombone,Đồng (Brass),Clarinet,Lưỡi gà đơn (Single reed),0,0,0.4,0.3666666666666667,81.53
+456,Trombone\Trombone_013.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.2,1.0,86.81
+457,Trombone\Trombone_014.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,89.26
+458,Trombone\Trombone_015.wav,Trombone,Đồng (Brass),French Horn,Đồng (Brass),0,1,0.6,0.4777777777777777,87.56
+459,Trombone\Trombone_016.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,85.89
+460,Trombone\Trombone_017.wav,Trombone,Đồng (Brass),Ocarina,Sáo hình bình (Vessel flute),0,0,0.2,0.5,83.83
+461,Trombone\Trombone_018.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,89.82
+462,Trombone\Trombone_019.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,83.67
+463,Trombone\Trombone_020.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,87.54
+464,Trombone\Trombone_021.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,86.27
+465,Trombone\Trombone_022.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,95.7
+466,Trombone\Trombone_023.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,94.4
+467,Trombone\Trombone_024.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,87.61
+468,Trombone\Trombone_025.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,87.19
+469,Trombone\Trombone_026.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,93.11
+470,Trombone\Trombone_027.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,82.92
+471,Trombone\Trombone_028.wav,Trombone,Đồng (Brass),Trumpet,Đồng (Brass),0,1,0.6,0.6388888888888888,84.57
+472,Trombone\Trombone_029.wav,Trombone,Đồng (Brass),Saxophone,Lưỡi gà đơn (Single reed),0,0,0.2,0.2,87.36
+473,Trombone\Trombone_030.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,0.95,89.82
+474,Trombone\Trombone_031.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,79.4
+475,Trombone\Trombone_032.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,0.8666666666666667,95.7
+476,Trombone\Trombone_033.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,82.53
+477,Trombone\Trombone_034.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,82.14
+478,Trombone\Trombone_035.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,85.89
+479,Trombone\Trombone_036.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.2,1.0,90.22
+480,Trombone\Trombone_037.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,1.0,86.97
+481,Trombone\Trombone_038.wav,Trombone,Đồng (Brass),Tuba,Đồng (Brass),0,1,0.0,0.0,85.8
+482,Trombone\Trombone_039.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,85.73
+483,Trombone\Trombone_040.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,84.65
+484,Trombone\Trombone_041.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,85.99
+485,Trombone\Trombone_042.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,0.95,82.53
+486,Trombone\Trombone_043.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,89.15
+487,Trombone\Trombone_044.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,86.42
+488,Trombone\Trombone_045.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,1.0,94.4
+489,Trombone\Trombone_046.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,93.11
+490,Trombone\Trombone_047.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,85.66
+491,Trombone\Trombone_048.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,0.95,88.07
+492,Trombone\Trombone_049.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,87.02
+493,Trombone\Trombone_050.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.4,0.75,87.54
+494,Trombone\Trombone_051.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,0.95,72.39
+495,Trombone\Trombone_052.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,0.95,88.57
+496,Trombone\Trombone_053.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.8,1.0,82.22
+497,Trombone\Trombone_054.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.4,1.0,85.37
+498,Trombone\Trombone_055.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.2,1.0,80.19
+499,Trombone\Trombone_056.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.4,0.75,89.52
+500,Trombone\Trombone_057.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,85.99
+501,Trombone\Trombone_058.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,1.0,1.0,90.35
+502,Trombone\Trombone_059.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.2,1.0,90.22
+503,Trombone\Trombone_060.wav,Trombone,Đồng (Brass),Trombone,Đồng (Brass),1,1,0.6,0.9166666666666666,83.63
+504,Trumpet\Trumpet_001.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.4,1.0,83.99
+505,Trumpet\Trumpet_002.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,96.97
+506,Trumpet\Trumpet_003.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,94.7
+507,Trumpet\Trumpet_004.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.8,0.8875,84.87
+508,Trumpet\Trumpet_005.wav,Trumpet,Đồng (Brass),Ocarina,Sáo hình bình (Vessel flute),0,0,0.2,0.3333333333333333,86.76
+509,Trumpet\Trumpet_006.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.6,0.9166666666666666,77.19
+510,Trumpet\Trumpet_007.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,94.7
+511,Trumpet\Trumpet_008.wav,Trumpet,Đồng (Brass),French Horn,Đồng (Brass),0,1,0.0,0.0,71.85
+512,Trumpet\Trumpet_009.wav,Trumpet,Đồng (Brass),Saxophone,Lưỡi gà đơn (Single reed),0,0,0.0,0.0,81.81
+513,Trumpet\Trumpet_010.wav,Trumpet,Đồng (Brass),Trombone,Đồng (Brass),0,1,0.6,0.5888888888888889,84.57
+514,Trumpet\Trumpet_011.wav,Trumpet,Đồng (Brass),Ocarina,Sáo hình bình (Vessel flute),0,0,0.0,0.0,81.83
+515,Trumpet\Trumpet_012.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.6,1.0,86.12
+516,Trumpet\Trumpet_013.wav,Trumpet,Đồng (Brass),French Horn,Đồng (Brass),0,1,0.8,0.6791666666666667,77.5
+517,Trumpet\Trumpet_014.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.6,1.0,87.22
+518,Trumpet\Trumpet_015.wav,Trumpet,Đồng (Brass),Trombone,Đồng (Brass),0,1,0.6,0.5333333333333333,83.37
+519,Trumpet\Trumpet_016.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.2,1.0,82.79
+520,Trumpet\Trumpet_017.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.8,0.95,90.02
+521,Trumpet\Trumpet_018.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.8,1.0,90.99
+522,Trumpet\Trumpet_019.wav,Trumpet,Đồng (Brass),French Horn,Đồng (Brass),0,1,0.2,0.2,85.75
+523,Trumpet\Trumpet_020.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.2,1.0,82.79
+524,Trumpet\Trumpet_021.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.4,0.75,77.07
+525,Trumpet\Trumpet_022.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.8,0.95,87.27
+526,Trumpet\Trumpet_023.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.2,1.0,85.45
+527,Trumpet\Trumpet_024.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.4,0.75,85.37
+528,Trumpet\Trumpet_025.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.8,0.8041666666666667,84.98
+529,Trumpet\Trumpet_026.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,94.58
+530,Trumpet\Trumpet_027.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,93.57
+531,Trumpet\Trumpet_028.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,85.51
+532,Trumpet\Trumpet_029.wav,Trumpet,Đồng (Brass),French Horn,Đồng (Brass),0,1,0.2,0.25,88.4
+533,Trumpet\Trumpet_030.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,96.7
+534,Trumpet\Trumpet_031.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.6,1.0,88.94
+535,Trumpet\Trumpet_032.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.6,0.9166666666666666,87.27
+536,Trumpet\Trumpet_033.wav,Trumpet,Đồng (Brass),Saxophone,Lưỡi gà đơn (Single reed),0,0,0.2,0.5,79.42
+537,Trumpet\Trumpet_034.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,90.32
+538,Trumpet\Trumpet_035.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,85.05
+539,Trumpet\Trumpet_036.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,94.08
+540,Trumpet\Trumpet_037.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.2,1.0,83.89
+541,Trumpet\Trumpet_038.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,88.52
+542,Trumpet\Trumpet_039.wav,Trumpet,Đồng (Brass),Saxophone,Lưỡi gà đơn (Single reed),0,0,0.0,0.0,88.07
+543,Trumpet\Trumpet_040.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.6,0.7555555555555555,83.98
+544,Trumpet\Trumpet_041.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,94.02
+545,Trumpet\Trumpet_042.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.4,0.75,88.1
+546,Trumpet\Trumpet_043.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.6,0.7555555555555555,86.78
+547,Trumpet\Trumpet_044.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.8,0.8041666666666667,94.19
+548,Trumpet\Trumpet_045.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,85.51
+549,Trumpet\Trumpet_046.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,94.58
+550,Trumpet\Trumpet_047.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,96.97
+551,Trumpet\Trumpet_048.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,84.98
+552,Trumpet\Trumpet_049.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,95.49
+553,Trumpet\Trumpet_050.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,95.49
+554,Trumpet\Trumpet_051.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.4,1.0,77.19
+555,Trumpet\Trumpet_052.wav,Trumpet,Đồng (Brass),Trombone,Đồng (Brass),0,1,0.6,0.5333333333333333,85.33
+556,Trumpet\Trumpet_053.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,94.08
+557,Trumpet\Trumpet_054.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.6,1.0,86.78
+558,Trumpet\Trumpet_055.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.8,0.95,90.02
+559,Trumpet\Trumpet_056.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,96.7
+560,Trumpet\Trumpet_057.wav,Trumpet,Đồng (Brass),Trombone,Đồng (Brass),0,1,0.2,0.2,83.71
+561,Trumpet\Trumpet_058.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,1.0,1.0,93.0
+562,Trumpet\Trumpet_059.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.8,0.95,88.94
+563,Trumpet\Trumpet_060.wav,Trumpet,Đồng (Brass),Trumpet,Đồng (Brass),1,1,0.4,1.0,85.45
+564,Tuba\Tuba_001.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.6,0.8666666666666667,93.73
+565,Tuba\Tuba_002.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,0.8875,85.05
+566,Tuba\Tuba_003.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,85.18
+567,Tuba\Tuba_004.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,91.72
+568,Tuba\Tuba_005.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,91.46
+569,Tuba\Tuba_006.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,92.54
+570,Tuba\Tuba_007.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,90.37
+571,Tuba\Tuba_008.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,91.72
+572,Tuba\Tuba_009.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,85.38
+573,Tuba\Tuba_010.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,89.52
+574,Tuba\Tuba_011.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,0.8875,97.1
+575,Tuba\Tuba_012.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,92.14
+576,Tuba\Tuba_013.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,92.14
+577,Tuba\Tuba_014.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,94.55
+578,Tuba\Tuba_015.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,88.9
+579,Tuba\Tuba_016.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,92.68
+580,Tuba\Tuba_017.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,0.95,91.46
+581,Tuba\Tuba_018.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,89.38
+582,Tuba\Tuba_019.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,83.64
+583,Tuba\Tuba_020.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,90.28
+584,Tuba\Tuba_021.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,86.1
+585,Tuba\Tuba_022.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,96.65
+586,Tuba\Tuba_023.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,86.07
+587,Tuba\Tuba_024.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,1.0,92.68
+588,Tuba\Tuba_025.wav,Tuba,Đồng (Brass),French Horn,Đồng (Brass),0,1,0.2,0.5,82.15
+589,Tuba\Tuba_026.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,0.8041666666666667,86.45
+590,Tuba\Tuba_027.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,92.9
+591,Tuba\Tuba_028.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,88.62
+592,Tuba\Tuba_029.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.6,0.8666666666666667,90.28
+593,Tuba\Tuba_030.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,91.99
+594,Tuba\Tuba_031.wav,Tuba,Đồng (Brass),French Horn,Đồng (Brass),0,1,0.0,0.0,90.46
+595,Tuba\Tuba_032.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,92.54
+596,Tuba\Tuba_033.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,90.21
+597,Tuba\Tuba_034.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,94.98
+598,Tuba\Tuba_035.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,96.65
+599,Tuba\Tuba_036.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,88.62
+600,Tuba\Tuba_037.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,91.23
+601,Tuba\Tuba_038.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.6,0.9166666666666666,95.26
+602,Tuba\Tuba_039.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.4,0.8333333333333333,81.37
+603,Tuba\Tuba_040.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,90.22
+604,Tuba\Tuba_041.wav,Tuba,Đồng (Brass),French Horn,Đồng (Brass),0,1,0.0,0.0,84.53
+605,Tuba\Tuba_042.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.6,0.8055555555555555,95.26
+606,Tuba\Tuba_043.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.6,0.9166666666666666,89.07
+607,Tuba\Tuba_044.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,0.8875,97.1
+608,Tuba\Tuba_045.wav,Tuba,Đồng (Brass),French Horn,Đồng (Brass),0,1,0.0,0.0,88.56
+609,Tuba\Tuba_046.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,85.74
+610,Tuba\Tuba_047.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,1.0,94.55
+611,Tuba\Tuba_048.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,91.05
+612,Tuba\Tuba_049.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,87.35
+613,Tuba\Tuba_050.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,94.98
+614,Tuba\Tuba_051.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,88.07
+615,Tuba\Tuba_052.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,96.29
+616,Tuba\Tuba_053.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,0.8041666666666667,91.35
+617,Tuba\Tuba_054.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,86.48
+618,Tuba\Tuba_055.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,93.42
+619,Tuba\Tuba_056.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,1.0,88.39
+620,Tuba\Tuba_057.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,96.29
+621,Tuba\Tuba_058.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,0.8041666666666667,93.73
+622,Tuba\Tuba_059.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,1.0,1.0,89.07
+623,Tuba\Tuba_060.wav,Tuba,Đồng (Brass),Tuba,Đồng (Brass),1,1,0.8,0.95,93.71

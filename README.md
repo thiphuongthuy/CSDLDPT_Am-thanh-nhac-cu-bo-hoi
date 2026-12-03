@@ -1,5 +1,19 @@
 # Trích xuất 20 đặc trưng âm thanh
 
+## Bộ đặc trưng A–D (theo Bảng 1 và 2)
+
+Mô-đun [src/feature_sets.py](src/feature_sets.py) tạo một vector cố định cho
+mỗi audio, phù hợp trực tiếp với các mô hình phân loại. Bốn bộ có đúng số chiều
+trong bảng: A = 24, B = 78, C = 17 và D = 119.
+
+```powershell
+python src\feature_sets.py --input dataset_raw --output data\features_D.csv --set D
+```
+
+Thay `D` bằng `A`, `B` hoặc `C` để xuất riêng từng bộ. CSV gồm hai cột mô tả
+`file_path`, `instrument`, sau đó là các đặc trưng số. Các phép tính dùng audio
+mono 22.05 kHz, STFT 2048 mẫu và hop 512 mẫu.
+
 File [src/feature_extraction.py](src/feature_extraction.py) trích xuất 20 đặc trưng cho từng audio trong `dataset_raw`.
 
 ## Các đặc trưng
